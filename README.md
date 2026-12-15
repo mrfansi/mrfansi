@@ -59,3 +59,23 @@
 ## Where I contribute
 
 [viding.co](https://github.com/viding-co) · [harisenin.com](https://github.com/harisenincom) · [Gloopi Indonesia](https://github.com/gloopi-indonesia) · [DearPOS](https://github.com/dearpos) · [Bithinker](https://github.com/bithinker)
+
+## GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrfansi/mrfansi/main/profile/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/mrfansi/mrfansi/main/profile/stats.svg" alt="GitHub stats" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrfansi/mrfansi/main/profile/top-langs-dark.svg">
+    <img src="https://raw.githubusercontent.com/mrfansi/mrfansi/main/profile/top-langs.svg" alt="Top languages" height="165">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrfansi/mrfansi/main/profile/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/mrfansi/mrfansi/main/profile/snake.svg" alt="Contribution snake">
+  </picture>
+</p>
