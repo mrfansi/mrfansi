@@ -27,7 +27,7 @@ jobs:
 
       # fail_on_error keeps the last good card instead of committing an error card.
       - name: Stats card (light)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ env.GH_USER }}&${{ env.STATS }}&theme=light_github
@@ -36,7 +36,7 @@ jobs:
           fail_on_error: true
 
       - name: Stats card (dark)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ env.GH_USER }}&${{ env.STATS }}&theme=dark_github
@@ -45,7 +45,7 @@ jobs:
           fail_on_error: true
 
       - name: Top languages card (light)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=${{ env.GH_USER }}&${{ env.LANGS }}&theme=light_github
@@ -54,7 +54,7 @@ jobs:
           fail_on_error: true
 
       - name: Top languages card (dark)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=${{ env.GH_USER }}&${{ env.LANGS }}&theme=dark_github
